@@ -15,7 +15,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v2
         with:
-          node-version: '14' # أو أي إصدار آخر تحتاجه
+          node-version: '20' # أو أي إصدار آخر تحتاجه
 
       - name: Install Firebase CLI
         run: npm install -g firebase-tools
