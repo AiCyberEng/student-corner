@@ -1,0 +1,4 @@
+echo "
+steps:
+  - name: 'gcr.io/firebase-ci/firebase'
+    args: ['deploy', '--only', 'hosting']
