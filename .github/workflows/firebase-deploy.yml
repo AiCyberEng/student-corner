@@ -19,6 +19,6 @@ jobs:
 
       - name: Deploy to Firebase
         run: firebase deploy --only hosting
-        working-directory: Public  # هذا هو السطر الجديد الذي يجب إضافته
+        working-directory: ./Public  # استخدم './Public' بدلاً من 'Public'
         env:
           FIREBASE_TOKEN: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
